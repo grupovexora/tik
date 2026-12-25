@@ -1,0 +1,1 @@
+{"name":"tik-vxra-mp4","private":true,"type":"module","scripts":{"start":"node dev.js","test":"node --test"}}
